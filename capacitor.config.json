@@ -1,0 +1,8 @@
+{
+  "appId": "com.mygame.meowdoku",
+  "appName": "Meowdoku",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
